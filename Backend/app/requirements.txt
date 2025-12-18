@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+beautifulsoup4
+sqlalchemy
+alembic         # optional
+pydantic
+python-dotenv
+typing_extensions
